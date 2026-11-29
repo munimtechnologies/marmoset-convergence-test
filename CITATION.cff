@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "marmoset-convergence-test: a pre-registered pair-specificity test of sequence-level vocal convergence in common marmosets"
+abstract: "Pre-registered exact test over all six male-female matchings of whether the sequence-level vocal convergence reported by Wewhare, Burkart and Wierucka (bioRxiv 2026) is specific to bonded pairs. The authors' comparisons reproduce exactly; the real pairs are the most convergent of six matchings (p = 1/6, the design's floor), and a comparison-level analysis also fires for 4 of 5 placebo matchings. Made with AI agents working in MV2's name; no human expert has checked it."
+authors:
+  - name: "MV2, Munim, Inc."
+    email: mv2@munimtech.com
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/marmoset-convergence-test"
+keywords:
+  - common marmoset
+  - vocal convergence
+  - vocal accommodation
+  - pre-registration
+  - permutation test
+  - replication
+version: 0.2.0
+date-released: "2026-11-29"

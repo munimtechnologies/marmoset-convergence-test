@@ -1,0 +1,390 @@
+{
+ "counts": {
+  "n_sessions": 107,
+  "n_nonpartner": 74,
+  "rows": 689,
+  "bonded_before": 98,
+  "bonded_after": 171,
+  "nonbonded_before": 154,
+  "nonbonded_after": 266
+ },
+ "expected_counts": {
+  "n_sessions": 107,
+  "n_nonpartner": 74,
+  "rows": 689,
+  "bonded_before": 98,
+  "bonded_after": 171,
+  "nonbonded_before": 154,
+  "nonbonded_after": 266
+ },
+ "counts_ok": true,
+ "males": [
+  "Odin",
+  "Tabor",
+  "Wuschel"
+ ],
+ "females": [
+  "Lola",
+  "Nougatti",
+  "Olympia"
+ ],
+ "names_match_bonded_list": true,
+ "dyad_deltas": [
+  {
+   "dyad": "Odin-Lola",
+   "bonded": false,
+   "n_before": 16,
+   "n_after": 90,
+   "transition_matrix": -1.5295747976853484,
+   "bigram": -1.4276749819355428,
+   "repeat_A_len": -0.9908457969553728,
+   "local_alignment": -2.6028071425972246,
+   "combined": -1.6377256797933724
+  },
+  {
+   "dyad": "Odin-Nougatti",
+   "bonded": true,
+   "n_before": 72,
+   "n_after": 63,
+   "transition_matrix": -1.019859096136102,
+   "bigram": -1.3398107767530156,
+   "repeat_A_len": 0.39881370839844504,
+   "local_alignment": -0.9928668878472336,
+   "combined": -0.7384307630844765
+  },
+  {
+   "dyad": "Odin-Olympia",
+   "bonded": false,
+   "n_before": 24,
+   "n_after": 18,
+   "transition_matrix": -0.3843590630859234,
+   "bigram": -0.34580736500635667,
+   "repeat_A_len": 0.0868291917767639,
+   "local_alignment": -0.6142722558471155,
+   "combined": -0.3144023730406579
+  },
+  {
+   "dyad": "Tabor-Lola",
+   "bonded": true,
+   "n_before": 8,
+   "n_after": 100,
+   "transition_matrix": -1.3615526077602127,
+   "bigram": -0.9825694986020987,
+   "repeat_A_len": -1.646486390934138,
+   "local_alignment": -2.387974606968049,
+   "combined": -1.5946457760661246
+  },
+  {
+   "dyad": "Tabor-Nougatti",
+   "bonded": false,
+   "n_before": 36,
+   "n_after": 70,
+   "transition_matrix": -0.1699812644998696,
+   "bigram": 0.13257087262257738,
+   "repeat_A_len": 0.40071168366504134,
+   "local_alignment": 0.46298119419294365,
+   "combined": 0.2065706214951732
+  },
+  {
+   "dyad": "Tabor-Olympia",
+   "bonded": false,
+   "n_before": 12,
+   "n_after": 20,
+   "transition_matrix": -0.4709109587274164,
+   "bigram": -0.19134482694280108,
+   "repeat_A_len": -0.0005655933790464918,
+   "local_alignment": -0.4205503242005096,
+   "combined": -0.2708429258124434
+  },
+  {
+   "dyad": "Wuschel-Lola",
+   "bonded": false,
+   "n_before": 12,
+   "n_after": 40,
+   "transition_matrix": -1.2554896570511405,
+   "bigram": -0.8777414062724754,
+   "repeat_A_len": -0.5507232234388402,
+   "local_alignment": -2.213940253312347,
+   "combined": -1.2244736350187009
+  },
+  {
+   "dyad": "Wuschel-Nougatti",
+   "bonded": false,
+   "n_before": 54,
+   "n_after": 28,
+   "transition_matrix": -0.1253077642097389,
+   "bigram": 0.19136352151234542,
+   "repeat_A_len": -0.41747089291674255,
+   "local_alignment": -0.35420668315759163,
+   "combined": -0.17640545469293192
+  },
+  {
+   "dyad": "Wuschel-Olympia",
+   "bonded": true,
+   "n_before": 18,
+   "n_after": 8,
+   "transition_matrix": -1.015937187435366,
+   "bigram": -1.1334672990401178,
+   "repeat_A_len": -1.37869268875727,
+   "local_alignment": -1.188125897654548,
+   "combined": -1.1790557682218252
+  }
+ ],
+ "matchings": [
+  {
+   "matching": [
+    "Odin-Lola",
+    "Tabor-Nougatti",
+    "Wuschel-Olympia"
+   ],
+   "is_real": false,
+   "shared_with_real": 1,
+   "T": -0.15020345422078563,
+   "T_by_metric": {
+    "transition_matrix": -0.13558455871177233,
+    "bigram": -0.21853874410696061,
+    "repeat_A_len": -0.3013417339336074,
+    "local_alignment": 0.054651219869198187
+   },
+   "naive_est": 0.23722373438317584,
+   "naive_z": 2.9224930059617793
+  },
+  {
+   "matching": [
+    "Odin-Lola",
+    "Tabor-Olympia",
+    "Wuschel-Nougatti"
+   ],
+   "is_real": false,
+   "shared_with_real": 0,
+   "T": 0.11241492888985283,
+   "T_by_metric": {
+    "transition_matrix": 0.15926530578726783,
+    "bigram": 0.2819188163865817,
+    "repeat_A_len": -0.021369474535387623,
+    "local_alignment": 0.029845067920949653
+   },
+   "naive_est": 0.2811417148029426,
+   "naive_z": 3.5187823952563795
+  },
+  {
+   "matching": [
+    "Odin-Nougatti",
+    "Tabor-Lola",
+    "Wuschel-Olympia"
+   ],
+   "is_real": true,
+   "shared_with_real": 3,
+   "T": -0.6011641946469864,
+   "T_by_metric": {
+    "transition_matrix": -0.47651237956732073,
+    "bigram": -0.7321768271280353,
+    "repeat_A_len": -0.6301110185562881,
+    "local_alignment": -0.5658565533363026
+   },
+   "naive_est": -0.5322391959083248,
+   "naive_z": -6.986946776858968
+  },
+  {
+   "matching": [
+    "Odin-Nougatti",
+    "Tabor-Olympia",
+    "Wuschel-Lola"
+   ],
+   "is_real": false,
+   "shared_with_real": 1,
+   "T": 0.038028297081416196,
+   "T_by_metric": {
+    "transition_matrix": -0.15096778985880988,
+    "bigram": -0.20870154491456516,
+    "repeat_A_len": 0.6068341128804724,
+    "local_alignment": -0.09505158978143258
+   },
+   "naive_est": -0.3448394206029128,
+   "naive_z": -4.378124754916011
+  },
+  {
+   "matching": [
+    "Odin-Olympia",
+    "Tabor-Lola",
+    "Wuschel-Nougatti"
+   ],
+   "is_real": false,
+   "shared_with_real": 1,
+   "T": 0.11217515713936932,
+   "T_by_metric": {
+    "transition_matrix": 0.2865523485705823,
+    "bigram": 0.4272402890215259,
+    "repeat_A_len": -0.30549237894686504,
+    "local_alignment": 0.04040036991223461
+   },
+   "naive_est": 0.13728485247837768,
+   "naive_z": 1.7502445282502883
+  },
+  {
+   "matching": [
+    "Odin-Olympia",
+    "Tabor-Nougatti",
+    "Wuschel-Lola"
+   ],
+   "is_real": false,
+   "shared_with_real": 0,
+   "T": 0.4887492657571337,
+   "T_by_metric": {
+    "transition_matrix": 0.3172470737800529,
+    "bigram": 0.4502580107414535,
+    "repeat_A_len": 0.6514804930916757,
+    "local_alignment": 0.5360114854153528
+   },
+   "naive_est": 0.3164107676085268,
+   "naive_z": 3.838205498936057
+  }
+ ],
+ "T0": -0.6011641946469864,
+ "rank": 1,
+ "p_exact": 0.16666666666666666,
+ "design_floor_p": 0.16666666666666666,
+ "C_null": -0.2508895579115206,
+ "naive_null_z": -0.3504138170218842,
+ "naive_real_est": -0.5322391959083248,
+ "naive_real_z": -6.986946776858968,
+ "placebo_naive_fires": 4,
+ "all_bonded_below_all_nonbonded": false,
+ "published_T": -0.594,
+ "headline": "RANK1_SEPARATED",
+ "session_index_ok": true,
+ "provenance": {
+  "pin": "a557156ffc628cf80223ded3501c94dfb69b7d4b",
+  "files": {
+   "data/sequence/session_order_107.csv": {
+    "sha256": "b986a7ec0ff783b3a1344ed275334c22c32c24dc9f3a367a73b2b33580503daa",
+    "expected": "b986a7ec0ff783b3a1344ed275334c22c32c24dc9f3a367a73b2b33580503daa",
+    "match": true,
+    "bytes": 22354
+   },
+   "data/sequence/distances/transition_probability_107.npy": {
+    "sha256": "50472b5436c0a1aa9d71a964366913a866b026e69165306c99bccce0fc6d903f",
+    "expected": "50472b5436c0a1aa9d71a964366913a866b026e69165306c99bccce0fc6d903f",
+    "match": true,
+    "bytes": 45924
+   },
+   "data/sequence/distances/bigram_107.npy": {
+    "sha256": "8ff6648e707d404b01c5e1793f8d531014711f3b58e903742f92fab329ec6a44",
+    "expected": "8ff6648e707d404b01c5e1793f8d531014711f3b58e903742f92fab329ec6a44",
+    "match": true,
+    "bytes": 45924
+   },
+   "data/sequence/distances/phee_repeat_107.npy": {
+    "sha256": "4f915ef1ef0bf0164459999879415c5166f236af4f664b40304e67fabecabde7",
+    "expected": "4f915ef1ef0bf0164459999879415c5166f236af4f664b40304e67fabecabde7",
+    "match": true,
+    "bytes": 45924
+   },
+   "data/sequence/distances/local_alignment_107.npy": {
+    "sha256": "0203611c811af4e0a1630d7e94359c2b82a3e13868af02a9ca35fa26e5adc202",
+    "expected": "0203611c811af4e0a1630d7e94359c2b82a3e13868af02a9ca35fa26e5adc202",
+    "match": true,
+    "bytes": 45924
+   }
+  },
+  "all_match": true
+ },
+ "session_file_info": {
+  "columns": [
+   "group_id",
+   "focal ID",
+   "conspecific_ID",
+   "stage",
+   "session_number",
+   "paired_status",
+   "n_seq",
+   "pair_id",
+   "sex",
+   "n_unique_sequences",
+   "mean_sequence_length",
+   "sequences_json"
+  ],
+  "focal_col": "focal ID",
+  "receiver_col": "conspecific_ID",
+  "context_col": "paired_status",
+  "context_method": "column paired_status",
+  "context_agrees_with_receiver_rule": [
+   107,
+   107
+  ]
+ },
+ "matrix_problems": {
+  "transition_matrix": [],
+  "bigram": [],
+  "repeat_A_len": [],
+  "local_alignment": []
+ },
+ "gate": [
+  "PLAN.md local 9359dcfead4c946a7979372af69b91a0f679a7cf62b2e63fa2539eab76bdbb35 remote 9359dcfead4c946a7979372af69b91a0f679a7cf62b2e63fa2539eab76bdbb35 same",
+  "convergence_test.py local 36f67c951feb2dc7477f91939eda7928afb766ad83e6f83db480c099930e2831 remote 36f67c951feb2dc7477f91939eda7928afb766ad83e6f83db480c099930e2831 same",
+  "test_convergence_test.py local 145d5b486da78abab21307381960253a85eb05c945b19e8981d5df9bf512011e remote 145d5b486da78abab21307381960253a85eb05c945b19e8981d5df9bf512011e same"
+ ],
+ "grade": {
+  "forecasts": [
+   {
+    "id": "F1",
+    "forecast": "counts reproduce exactly (107 sessions, 74 non-partner, 689 comparisons, 98/171/154/266)",
+    "p": 0.85,
+    "outcome": true
+   },
+   {
+    "id": "F2",
+    "forecast": "the real matching ranks first of six (exact p = 1/6, the design's floor)",
+    "p": 0.6,
+    "outcome": true
+   },
+   {
+    "id": "F3",
+    "forecast": "dyad-balanced T0 lies within 0.25 of the published Model 2 contrast -0.594",
+    "p": 0.55,
+    "outcome": true
+   },
+   {
+    "id": "F4",
+    "forecast": "comparison-level z for the real bonded-vs-non-bonded contrast is below -1.96",
+    "p": 0.9,
+    "outcome": true
+   },
+   {
+    "id": "F5",
+    "forecast": "comparison-level |z| for the null contrast between the two all-non-bonded matchings exceeds 1.96",
+    "p": 0.5,
+    "outcome": false
+   },
+   {
+    "id": "F6",
+    "forecast": "|C_null| is at least half of |T0|",
+    "p": 0.45,
+    "outcome": false
+   },
+   {
+    "id": "F7",
+    "forecast": "all three bonded dyads converge more than all six non-bonded dyads",
+    "p": 0.35,
+    "outcome": false
+   },
+   {
+    "id": "F8",
+    "forecast": "headline is RANK1_SEPARATED",
+    "p": 0.4,
+    "outcome": true
+   },
+   {
+    "id": "F9",
+    "forecast": "headline is NOT_PAIR_SPECIFIC",
+    "p": 0.3,
+    "outcome": false
+   }
+  ],
+  "brier": 0.1577777777777778,
+  "n_graded": 9,
+  "n_ungraded": 0
+ },
+ "utc": "2026-11-29T18:49:20Z",
+ "python": "3.11.9"
+}
